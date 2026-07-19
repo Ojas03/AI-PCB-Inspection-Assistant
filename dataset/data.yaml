@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['copper', 'mousebite', 'open', 'pin-hole', 'short', 'spur']
+
+roboflow:
+  workspace: pcb-ai-workspace
+  project: deeppcb-4dhir-z2yl3
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/pcb-ai-workspace/deeppcb-4dhir-z2yl3/dataset/1
